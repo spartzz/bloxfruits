@@ -275,7 +275,7 @@ end
 
 local function buildUI()
     local gui = Instance.new("ScreenGui")
-    gui.Name = "kbfChestUI"
+    gui.Name = "CokeBoys Chest Farm"
     gui.ResetOnSpawn = false
     gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
     gui.Parent = LocalPlayer:WaitForChild("PlayerGui")
